@@ -1,0 +1,21 @@
+{
+  "settings": {
+    "notify": {
+      "label": "Desktop notifications for timers & reminders",
+      "description": "Show Noctalia notifications when countdowns, reminders, or alarms fire."
+    },
+    "sound": {
+      "label": "Chime sound when countdown, reminder, or alarm fires",
+      "description": "Play freedesktop stereo chimes on completion."
+    }
+  },
+  "notify": {
+    "countdown_title": "Countdown Complete",
+    "countdown_body": "Finished {duration} countdown.",
+    "countdown_started": "Finished countdown — Autoclicker started.",
+    "countdown_stopped": "Finished countdown — Autoclicker stopped.",
+    "remind_title": "Interval Reminder",
+    "alarm_title": "Alarm",
+    "silence": "Silence"
+  }
+}

@@ -1,0 +1,41 @@
+id = "sphyr/timeutil"
+name = "Timeutil"
+version = "1.0.0"
+plugin_api = 60
+author = "sphyr"
+license = "MIT"
+dependencies = ["gcc"]
+icon = "click"
+tags = ["utility", "autoclicker", "timer", "alarm", "time"]
+description = "Wayland uinput autoclicker and multi-mode time utility with Countdown, Remind Every, Alarms, and Stopwatch modes."
+
+[[setting]]
+key = "notify"
+type = "bool"
+label_key = "settings.notify.label"
+description_key = "settings.notify.description"
+default = true
+
+[[setting]]
+key = "sound"
+type = "bool"
+label_key = "settings.sound.label"
+description_key = "settings.sound.description"
+default = true
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 520
+height = 580
+placement = "attached"
+position = "auto"
+open_near_click = true
